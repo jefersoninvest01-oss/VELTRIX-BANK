@@ -1,0 +1,22 @@
+seu-projeto/
+├── public/
+│   └── veiculos/          <-- Crie esta pasta aqui!
+│       ├── honda-civic.jpg
+│       ├── toyota-corolla.jpg
+│       ├── byd-seal.jpg
+│       ├── byd-dolphin.jpg
+│       ├── gwm-haval-h6.jpg
+│       ├── gwm-ora-03.jpg
+│       ├── leapmotor-c10.jpg
+│       ├── kia-bongo.jpg
+│       ├── hyundai-hr.jpg
+│       ├── scania-r450.jpg
+│       ├── volvo-fh540.jpg
+│       ├── carreta-tanque.jpg
+│       ├── carreta-graneleira.jpg
+│       ├── honda-cg160.jpg
+│       ├── yamaha-r6.jpg
+│       └── bmw-r1250gs.jpg
+├── src/
+│   ├── veiculosDados.js
+│   └── VeiculosEmprestimosSubPanel.jsx
